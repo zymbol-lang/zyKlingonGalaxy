@@ -9,7 +9,7 @@ A diferencia de [hallazgos_es.md](hallazgos_es.md), que registra bugs y carencia
 **Resumen:** Hov veS sí tiene i18n — tres idiomas (pIqaD, inglés, español) — pero
 con el mecanismo de primera generación: el idioma es un parámetro y cada cadena
 visible es una línea de dibujo duplicada por idioma. La doctrina vigente está en
-[interpreter/USERAPPI18N.md](../interpreter/USERAPPI18N.md) y la referencia
+`zymbol-design/USERAPPI18N.md` y la referencia
 implementada en [囲碁](../GO/).
 
 | ID | Tipo | Descripción | Estado |
@@ -217,7 +217,7 @@ implementada en [囲碁](../GO/).
 - **Archivos:** `HuD.zy`, `Hol/jatlh.zy`
 - **Descripción:** `Sel_Hol` es la primera pantalla del juego y se ve **una vez por
   sesión**. Después de elegir no había vuelta atrás sin reiniciar. Es el punto 9 de
-  la lista de [USERAPPI18N.md](../interpreter/USERAPPI18N.md).
+  la lista de `zymbol-design/USERAPPI18N.md`.
 - **Solución aplicada (2026-07-26):** `L` rota el idioma en el menú de dificultad y
   en el de fin de partida, con una fila que muestra el idioma actual. El marco se
   reconstruye con el ancho nuevo.
