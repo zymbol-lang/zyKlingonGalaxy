@@ -21,7 +21,7 @@ Cada entrada incluye: síntoma, contexto, investigación, workaround y clasifica
 ## HLZ-001 — Variables nuevas en bloques `? cond { }` no son visibles en el scope exterior
 
 **Tipo:** Bug (comportamiento inconsistente)
-**Estado:** Workaround aplicado
+**Estado:** **Rechazado** (2026-10-30) — no es un defecto: es la premisa **MEM-2** (`zymbol-design/PREMISES.md`), *«a variable is visible and modifiable only within the scope that declares it»*, y el bloque es un ámbito. Comprobado ese día con `f(fila) { ? fila == 2 { tipo = 2 } <~ tipo }`: los cuatro motores (zytw, zyvm, zyjs, zymbol_vm.js) lo rechazan **antes de ejecutar**, con `undefined variable 'tipo'`, en vez del error de ejecución de abajo. El workaround del juego es la forma correcta y se queda.
 **Encontrado en:** `klingon/jagh.zy` — función `chen_ghom`
 
 ### Síntoma
